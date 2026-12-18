@@ -1,28 +1,28 @@
 {
-  "versionCode": 120,
-  "versionName": "1.2.0",
+  "versionCode": 130,
+  "versionName": "1.3.0",
   "minSdk": 24,
   "notes": {
-    "tk": "Täze: «Ýyrtyjy birikme» — serwer kesilende TUURAN birnäçe serweri bir wagtda barlaýar we diňe işleýänine geçýär; bir görnüşli serwerler bilelikde petiklense, beýleki görnüşe (mysal üçin Hysteria2) geçýär. «Hytaý saýtlaryndan başga hemme zat» saýlananda TikTok indi hemişe VPN arkaly gidýär.",
-    "ru": "Новое: «Обход блокировок» — когда сервер обрывается, TUURAN проверяет сразу несколько серверов и переходит только на рабочий; если серверы одного типа блокируются вместе, переходит на другой тип (например, Hysteria2). В режиме «Всё, кроме китайских сайтов» TikTok теперь всегда идёт через VPN.",
-    "en": "New: “Block-proof switching” — when the server drops, TUURAN checks several servers at once and moves only to one that answers; if servers of one kind are blocked together, it moves to the other kind (for example Hysteria2). With “Everything except Chinese sites”, TikTok now always goes through the VPN."
+    "tk": "Täze: TUURAN-yň täze görnüşi — Aurora halkasy bilen täze birikme düwmesi, hereketli arka fon, oýun režiminiň öz aýratyn görnüşi (ot reňkleri, nyşana alyjy halka, uçgunlar) we janly animasiýalar. TikTok üçin goşulan düzgün aýryldy.",
+    "ru": "Новое: новый облик TUURAN — кнопка подключения с кольцом-авророй, живой фон, свой стиль игрового режима (огненные цвета, прицельное кольцо, искры) и плавные анимации. Правило для TikTok убрано.",
+    "en": "New: a new look for TUURAN — a connect button with an aurora ring, a living background, a look of its own for Game mode (fire colours, sights around the ring, embers) and smooth animations. The TikTok rule was removed."
   },
   "apks": {
     "arm64-v8a": {
       "urls": [
-        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/apk/TUURAN_1.2.0_arm64-v8a.apk",
-        "https://github.com/torejumayew07-coder/tuuran/raw/main/apk/TUURAN_1.2.0_arm64-v8a.apk"
+        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/apk/TUURAN_1.3.0_arm64-v8a.apk",
+        "https://github.com/torejumayew07-coder/tuuran/raw/main/apk/TUURAN_1.3.0_arm64-v8a.apk"
       ],
-      "sha256": "c668c66bf9f1ba078b79271bd1002dc4e1df9810c3ac1021f4bd37c232b504da",
-      "size": 35951346
+      "sha256": "5209ebf26cbc586d0d4f2589664c9518e8487094e959e391707b810de91cc601",
+      "size": 35971826
     },
     "armeabi-v7a": {
       "urls": [
-        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/apk/TUURAN_1.2.0_armeabi-v7a.apk",
-        "https://github.com/torejumayew07-coder/tuuran/raw/main/apk/TUURAN_1.2.0_armeabi-v7a.apk"
+        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/apk/TUURAN_1.3.0_armeabi-v7a.apk",
+        "https://github.com/torejumayew07-coder/tuuran/raw/main/apk/TUURAN_1.3.0_armeabi-v7a.apk"
       ],
-      "sha256": "1e074e12d2fb10699fdd582206fbd4e4aa1e69e587ec968bc21c0ce3110ee584",
-      "size": 36520704
+      "sha256": "55be1f9116945349f41fbe7a4222e8555887ff6233c77b7752b3927f36959811",
+      "size": 36541184
     }
   }
 }

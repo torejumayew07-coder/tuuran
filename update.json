@@ -1,28 +1,21 @@
 {
-  "versionCode": 140,
-  "versionName": "1.4.0",
+  "package": "com.tuuran.vpn.synag",
+  "versionCode": 151,
+  "versionName": "1.5.1",
   "minSdk": 24,
   "notes": {
-    "tk": "Täze: TUURAN ilkinji 1.0.0 wersiýanyň çalt we ygtybarly işleýşine gaýtdy. Häzirki owadan görnüşi, mahabat petikleýji we programmanyň içinden täzelenme galdy, goşmaça kömekçiler aýryldy.",
-    "ru": "Новое: TUURAN вернулся к быстрой и надёжной работе первой версии 1.0.0. Остались нынешний красивый облик, блокировщик рекламы и обновление внутри приложения; дополнительные помощники убраны.",
-    "en": "New: TUURAN is back to the fast, reliable workings of the first version, 1.0.0. The current look, the ad blocker and in-app updates stay; the extra helpers were removed."
+    "tk": "GYRAT üçin täzelenme: täze ýyldyrym at nyşany, täze baş ekran, birikmek has düşnükli.",
+    "ru": "Обновление GYRAT: новый знак, новый главный экран, понятнее видно подключение.",
+    "en": "An update for GYRAT: a new emblem, a new home screen and a clearer view of the connection."
   },
   "apks": {
     "arm64-v8a": {
       "urls": [
-        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/apk/TUURAN_1.4.0_arm64-v8a.apk",
-        "https://github.com/torejumayew07-coder/tuuran/raw/main/apk/TUURAN_1.4.0_arm64-v8a.apk"
+        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/synag/GYRAT_1.5.1_arm64-v8a.apk",
+        "https://github.com/torejumayew07-coder/tuuran/raw/main/synag/GYRAT_1.5.1_arm64-v8a.apk"
       ],
-      "sha256": "d2e24cfa580372a6480aab0e7bd3d14c705b2351cf3ba5a7a87177ec3cbf1dec",
-      "size": 35930444
-    },
-    "armeabi-v7a": {
-      "urls": [
-        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/apk/TUURAN_1.4.0_armeabi-v7a.apk",
-        "https://github.com/torejumayew07-coder/tuuran/raw/main/apk/TUURAN_1.4.0_armeabi-v7a.apk"
-      ],
-      "sha256": "662ca911253e40106eabed301626c5d70b0cfc684e0bc1f1cdaa9ccc10881c77",
-      "size": 36499802
+      "sha256": "711e16c088c5a7cfcda45b2638818763585b9cdfe6b1abe8e99af19be49ffd00",
+      "size": 35776257
     }
   }
 }

@@ -1,0 +1,21 @@
+{
+  "package": "com.tuuran.vpn.synag",
+  "versionCode": 151,
+  "versionName": "1.5.1",
+  "minSdk": 24,
+  "notes": {
+    "tk": "GYRAT üçin täzelenme: täze ýyldyrym at nyşany, täze baş ekran, birikmek has düşnükli.",
+    "ru": "Обновление GYRAT: новый знак, новый главный экран, понятнее видно подключение.",
+    "en": "An update for GYRAT: a new emblem, a new home screen and a clearer view of the connection."
+  },
+  "apks": {
+    "arm64-v8a": {
+      "urls": [
+        "https://raw.githubusercontent.com/torejumayew07-coder/tuuran/main/synag/GYRAT_1.5.1_arm64-v8a.apk",
+        "https://github.com/torejumayew07-coder/tuuran/raw/main/synag/GYRAT_1.5.1_arm64-v8a.apk"
+      ],
+      "sha256": "711e16c088c5a7cfcda45b2638818763585b9cdfe6b1abe8e99af19be49ffd00",
+      "size": 35776257
+    }
+  }
+}
